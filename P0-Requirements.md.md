@@ -36,5 +36,7 @@ Say hello to RoSA. Your robot shopping assistant! Helping you with your client's
 - [ ] Robot should be able to add clients to the existing client list and take in their shopping order.
 - [ ] LALALALALA
 - [x] Robot should be able to take in account discounts noted by the vendors.
+- [ ] LALALALALALALALALALAA
+- [ ] FALALALALALALALALALALALALALALA
 Tech Stack
 UiPath Studio
