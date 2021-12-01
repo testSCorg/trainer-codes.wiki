@@ -26,6 +26,7 @@ Say hello to RoSA. Your robot shopping assistant! Helping you with your client's
 - [ ] place orders to store locations for customers
 - [ ] view order history of customer
 - [ ] view order history of location
+- [ ] OMG ITS ITS FOUND
 
 ## Dummy 2
 
