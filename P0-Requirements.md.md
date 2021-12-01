@@ -10,13 +10,6 @@ Readme.md should contain the P0 specs checked with what you've accomplished so f
 ## Robotic Shopping Assistant
 Say hello to RoSA. Your robot shopping assistant! Helping you with your client's groceries.
 
-## MVP
-- [ ] add a new customer
-- [ ] search customers by name
-- [ ] display details of an order
-- [ ] place orders to store locations for customers
-- [ ] view order history of customer
-- [ ] view order history of location
 ## Dummy1
 
 - [ ] Robot should be able to take client shopping lists and place orders on the appropriate vendors.
@@ -25,6 +18,15 @@ Say hello to RoSA. Your robot shopping assistant! Helping you with your client's
 - [ ] Robot should be able to add clients to the existing client list and take in their shopping order.
 - [x] Robot should be able to add more vendors in the existing vendor collection.
 - [x] Robot should be able to take in account discounts noted by the vendors.
+
+## MVP
+- [ ] add a new customer
+- [ ] search customers by name
+- [ ] display details of an order
+- [ ] place orders to store locations for customers
+- [ ] view order history of customer
+- [ ] view order history of location
+
 ## Dummy 2
 
 - [x] Robot should be able to take client shopping lists and place orders on the appropriate vendors.
