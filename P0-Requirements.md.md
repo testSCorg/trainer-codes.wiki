@@ -19,7 +19,7 @@ Say hello to RoSA. Your robot shopping assistant! Helping you with your client's
 - [x] Robot should be able to add more vendors in the existing vendor collection.
 - [x] Robot should be able to take in account discounts noted by the vendors.
 
-## MVP
+## MVP Functionalities
 - [ ] add a new customer
 - [ ] search customers by name
 - [ ] display details of an order
